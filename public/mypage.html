@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>マイページ｜MyPage Demo</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👤</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <div class="row">
+      <h1>マイページ</h1>
+      <button id="logout" class="ghost">ログアウト</button>
+    </div>
+
+    <dl class="profile">
+      <dt>メールアドレス</dt><dd id="email">…</dd>
+      <dt>登録日</dt><dd id="createdAt">…</dd>
+    </dl>
+
+    <form id="profileForm">
+      <label>表示名
+        <input type="text" name="displayName" required>
+      </label>
+      <label>自己紹介（500文字まで）
+        <textarea name="bio" rows="4" maxlength="500" placeholder="未設定"></textarea>
+      </label>
+      <button type="submit" class="primary">プロフィールを保存</button>
+    </form>
+
+    <p id="message" class="message" role="alert"></p>
+  </main>
+  <script src="mypage.js"></script>
+</body>
+</html>

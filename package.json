@@ -1,0 +1,17 @@
+{
+  "name": "mypage-demo",
+  "version": "1.0.0",
+  "description": "会員登録・ログイン・マイページ(プロフィール編集)のフルスタック実装デモ",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

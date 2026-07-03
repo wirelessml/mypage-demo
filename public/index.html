@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyPage Demo｜ログイン</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👤</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>MyPage Demo</h1>
+    <p class="sub">会員登録・ログイン・マイページのフルスタック実装デモ</p>
+
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-panel="login" role="tab">ログイン</button>
+      <button class="tab" data-panel="signup" role="tab">新規登録</button>
+    </div>
+
+    <form id="login" class="panel active" novalidate>
+      <label>メールアドレス
+        <input type="email" name="email" required autocomplete="email">
+      </label>
+      <label>パスワード
+        <input type="password" name="password" required autocomplete="current-password">
+      </label>
+      <button type="submit" class="primary">ログイン</button>
+    </form>
+
+    <form id="signup" class="panel" novalidate>
+      <label>表示名
+        <input type="text" name="displayName" required autocomplete="nickname">
+      </label>
+      <label>メールアドレス
+        <input type="email" name="email" required autocomplete="email">
+      </label>
+      <label>パスワード（8文字以上）
+        <input type="password" name="password" required minlength="8" autocomplete="new-password">
+      </label>
+      <button type="submit" class="primary">登録してはじめる</button>
+    </form>
+
+    <p id="message" class="message" role="alert"></p>
+  </main>
+  <script src="auth.js"></script>
+</body>
+</html>
